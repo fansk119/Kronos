@@ -1,0 +1,18 @@
+# 基础依赖
+numpy
+pandas
+matplotlib
+scikit-learn
+
+# 深度学习
+torch
+
+# 数据处理
+pyyaml
+
+# Web UI
+flask
+
+# 其他
+requests
+python-dateutil
